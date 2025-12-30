@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+}
+#questions {
+    max-height: 500px;   /* limits height if many questions */
+    overflow-y: auto;    /* scrollable */
+    padding-right: 10px; /* spacing */
+}
+
+pre {
+    background-color: #f8f9fa; /* light grey for code blocks */
+    padding: 5px;
+    border-radius: 4px;
+}
